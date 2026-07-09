@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>❤️بنوتة حمودي</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>أهلاً بيك يا اجمل بنوتة في العالم ❤️</h1>
+
+    <img src="photo1.jpg" alt="Photo" width="300">
+
+    <br><br>
+
+    <audio controls>
+        <source src="music.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+        <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Favorite Person ❤️</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Cairo', sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            overflow-x: hidden;
+            background: radial-gradient(circle at top, #ffd6e8 0%, #ffeef6 40%, #fff7fb 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 30px 15px;
+            position: relative;
+        }
+
+        /* الخلفية المتحركة */
+        body::before {
+            content: '';
+            position: absolute;
+            width: 200%;
+            height: 200%;
+            background: repeating-radial-gradient(circle, rgba(255, 255, 255, 0.15) 0px, rgba(255, 255, 255, 0.15) 2px, transparent 2px, transparent 80px);
+            animation: bgMove 25s linear infinite;
+        }
+
+        @keyframes bgMove {
+            from { transform: translate(0, 0); }
+            to { transform: translate(-120px, -120px); }
+        }
+
+        .bg-text {
+            position: absolute;
+            top: 5%;
+            width: 100%;
+            text-align: center;
+            font-size: 34px;
+            font-weight: 900;
+            color: rgba(255, 70, 120, 0.16);
+            letter-spacing: 2px;
+            animation: pulse 3s infinite;
+            z-index: 1;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        /* الكارت */
+        .container {
+            position: relative;
+            width: 95%;
+            max-width: 700px;
+            padding: 45px 30px;
+            border-radius: 35px;
+            background: rgba(255, 255, 255, 0.28);
+            backdrop-filter: blur(18px);
+            box-shadow: 0 15px 40px rgba(255, 80, 130, 0.18), inset 0 0 15px rgba(255, 255, 255, 0.4);
+            text-align: center;
+            animation: fadeUp 1.7s ease;
+            z-index: 5;
+        }
+
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(40px) scale(.95); }
+            to { opacity: 1; transform: translateY(0) scale(1); }
+        }
+
+        .top-heart {
+            font-size: 60px;
+            animation: heartBeat 2s infinite;
+        }
+
+        @keyframes heartBeat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.18); }
+        }
+
+        h1 { color: #ff3d7a; font-size: 35px; margin-top: 10px; font-weight: 900; }
+        
+        .line { width: 85px; height: 4px; background: #ff7ca8; border-radius: 50px; margin: 18px auto; }
+
+        #timer {
+            margin: 20px 0;
+            color: #ff3d7a;
+            font-weight: bold;
+            font-size: 19px;
+            background: rgba(255, 255, 255, 0.4);
+            padding: 12px 24px;
+            border-radius: 15px;
+            display: inline-block;
+            border: 1px solid rgba(255, 61, 122, 0.2);
+            line-height: 1.6;
+        }
+
+        p { color: #555; font-size: 18px; line-height: 2.1; }
+        
+        .highlight { color: #ff3d7a; font-weight: 700; }
+
+        .btn {
+            margin-top: 28px;
+            border: none;
+            padding: 14px 35px;
+            border-radius: 40px;
+            background: linear-gradient(135deg, #ff4f88, #ff7aa8);
+            color: white;
+            font-size: 17px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: .4s;
+            box-shadow: 0 10px 25px rgba(255, 80, 130, .3);
+        }
+
+        .btn:hover { transform: translateY(-3px) scale(1.05); box-shadow: 0 15px 30px rgba(255, 80, 130, .4); }
+
+        .hidden-message {
+            margin-top: 30px;
+            display: none;
+            background: rgba(255, 255, 255, 0.4);
+            padding: 22px;
+            border-radius: 25px;
+            color: #ff2f73;
+            line-height: 2.1;
+            font-size: 18px;
+            animation: showMsg 1s ease;
+        }
+
+        @keyframes showMsg {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .album-section { margin-top: 40px; display: none; animation: fadeUp 1.5s ease; }
+        
+        .album-title { color: #ff3d7a; margin-bottom: 25px; font-size: 28px; }
+
+        .album-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 18px; }
+
+        .album-card {
+            background: rgba(255, 255, 255, 0.35);
+            padding: 10px;
+            border-radius: 25px;
+            backdrop-filter: blur(10px);
+            transition: .4s;
+            box-shadow: 0 10px 25px rgba(255, 105, 150, 0.12);
+        }
+
+        .album-card:hover { transform: translateY(-10px) rotate(2deg); border: 2px solid #ff7ca8; }
+
+        .album-card img { width: 100%; height: 220px; object-fit: cover; border-radius: 18px; margin-bottom: 10px; }
+
+        /* الورود المتساقطة */
+        .flower {
+            position: absolute;
+            top: -10%;
+            z-index: 10;
+            pointer-events: none;
+            animation: fall linear forwards;
+        }
+
+        @keyframes fall { to { transform: translateY(110vh) rotate(360deg); } }
+
+        .heart { position: absolute; bottom: -20px; color: #ff8fb6; animation: float linear infinite; opacity: .7; }
+
+        @keyframes float {
+            0% { transform: translateY(0) rotate(0deg); opacity: 0; }
+            15% { opacity: .7; }
+            100% { transform: translateY(-120vh) rotate(360deg); opacity: 0; }
+        }
+
+        /* نافذة الاحتفال بالتلات شهور النافذة المنبثقة */
+        .modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.4);
+            backdrop-filter: blur(8px);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 100;
+            opacity: 0;
+            visibility: hidden;
+            transition: 0.5s ease;
+        }
+
+        .modal-card {
+            background: white;
+            padding: 35px 25px;
+            border-radius: 30px;
+            text-align: center;
+            max-width: 450px;
+            width: 90%;
+            box-shadow: 0 20px 50px rgba(255, 61, 122, 0.3);
+            transform: scale(0.7);
+            transition: 0.5s ease;
+            border: 3px solid #ff7ca8;
+        }
+
+        .modal-overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .modal-overlay.active .modal-card {
+            transform: scale(1);
+        }
+
+        .modal-card h2 {
+            color: #ff3d7a;
+            font-size: 26px;
+            margin-bottom: 15px;
+        }
+
+        .modal-card p {
+            font-size: 19px;
+            color: #444;
+            margin-bottom: 25px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- نافذة شهرين مع بعض التلقائية المحدثة بالكلام الجميل -->
+    <div class="modal-overlay" id="anniversaryModal">
+        <div class="modal-card">
+            <div style="font-size: 50px; animation: heartBeat 1.5s infinite;">🎉💝</div>
+            <h2>أجمل 3شهور في حياتي! ✨</h2>
+            <div class="line"></div>
+            <p>
+                النهاردة كملنا <b>3شهور</b> مع بعض يا أروتي.. 💕<br>
+                تسعين يومًا والكون بوجودك أحلى، <br>
+                والضحكة طالعة من قلبي بجد. <br>
+                كل ثانية وإنتي نصي الحلو، ونوري، وعروستي الجميلة. 🌸
+            </p>
+            <button class="btn" onclick="closeModal()" style="margin-top: 0;">يا روحي يديمك ليا 💕</button>
+        </div>
+    </div>
+
+    <div class="bg-text">أحسن بنوتي في الكون كله 💖</div>
+
+    <div class="container">
+        <div class="top-heart">💖</div>
+        <h1>Beautiful Monthly Memory</h1>
+        <div class="line"></div>
+        
+        <div id="timer">جاري حساب أجمل اللحظات... ❤️</div>
+
+        <p>
+            يمكن دي مجرد صفحة بسيطة ✨<br>
+            بس معمولة مخصوص علشانك 💕<br><br>
+            وجودك بقى حاجة جميلة في أيامي...<br>
+            وحبيت أعملك ذكرى صغيرة<br>
+            <span class="highlight">لقراءة فاتحتنا ❤️</span><br><br>
+            من مهندس بيحاول يحول المشاعر لكود 👨‍💻🌷
+        </p>
+
+        <button class="btn" onclick="showContent()">اضغطي هنا يا أجمل عروسة ✨</button>
+
+        <div class="hidden-message" id="message">
+            <h2>✨ أحسن وأحن أروى في الكون كله ✨</h2>
+            <p>
+               شكراً لأنك أجمل حاجة وأعظم نعمة دخلت حياتي 🤍✨<br><br>
+
+يمكن الوقت اللي بينا لسه مش طويل، لكن بجد كفاية إنه خلاني أحس بمشاعر عمري ما حسيتها قبل كده.<br>
+معاكي عرفت يعني إيه راحة، يعني إيه أمان، ويعني إيه الإنسان يلاقي نصه التاني اللي كان بيدور عليه طول عمره. 🌹<br><br>
+
+كل يوم بيعدي، بحبك فيه أكتر من اليوم اللي قبله، وكل موقف بينا بيأكدلي إن اختياري ليكي كان أجمل قرار أخده قلبي قبل عقلي.<br>
+بقيتي أول دعوة بدعيها، وأول شخص بفكر فيه أول ما أصحى، وآخر حد بيكون في بالي قبل ما أنام. ❤️<br><br>
+
+وجودك في حياتي خلاني أشوف الدنيا بشكل مختلف<br>
+إنتِ مش بس حبيبتي... إنتِ صاحبة عمري، وسندي، وراحة قلبي، وبيتي اللي نفسي أرجعله كل يوم. 🏡🤍<br><br>
+
+أنا بحمد جدًا لربنا إنه جمع بينا، ورزقني ببنت قلبها أبيض، وعقلها جميل، وروحها مفيش زيها.<br>
+ولو رجع بيا الزمن ألف مرة، ففي كل مرة هختارك إنتِ... بنفس الحب، ويمكن أكتر. 💍✨<br><br>
+
+أوعدك إني هفضل أحبك في كل مراحل عمرنا... في أيام الفرح قبل الزعل، وفي السهولة قبل الصعوبة، وهفضل دايمًا سندك، وأمانك، وأكتر شخص يتمنى يشوف ضحكتك.<br><br>
+
+نفسي ييجي اليوم اللي أشوفك فيه زوجتي قدام الكل، ونبدأ بيتنا الصغير اللي هيبقى مليان حب ورحمة وذكريات حلوة، ونكبر سوا، ونحقق كل الأحلام اللي بنرسمها سوا. 🌸🤍<br><br>
+
+ربنا يديمك في حياتي أجمل نعمة، ويحفظك من كل سوء، ويكتب لنا الخير والسعادة في كل خطوة، ويجمعنا دايمًا على حب ومودة ورحمة. 🤲❤️<br><br>
+
+بحبك حبًّا يفوق كل الكلام... حب كل يوم بيكبر، وكل يوم بيخليني أحمد ربنا ألف مرة إنه رزقني بيكي.<br>
+إنتِ أجمل هدية، وأغلى إنسانة، وأحلى قدر كتبه ربنا لقلبي. 🤍♾️<br><br>
+
+وآخر كلامي...<br>
+لو خيروني بين الدنيا كلها وبينك، هختارك إنتِ من غير ما أفكر، لأن وجودك بالنسبالي هو الدنيا كلها. ❤️<br><br>
+
+بحبك جدًا جدًا جدًا... إلى ما لا نهاية. ∞🤍<br><br>
+
+تحياتي بكل الحب،<br>
+خطيبك المهندس محمد 👨‍💻💖
+            </p>
+        </div>
+
+        <div class="album-section" id="album">
+            <h2 class="album-title">📸 ذكرياتنا الجميلة</h2>
+            <div class="album-grid">
+                <div class="album-card"><img src="photo1.jpg"><span>أول ذكرياتنا ❤️</span></div>
+                <div class="album-card"><img src="photo2.jpg"><span>أجمل صورة ✨</span></div>
+                <div class="album-card"><img src="photo3.jpg"><span>ضحكتك المفضلة 💖</span></div>
+                <div class="album-card"><img src="photo4.jpg"><span>أحلى أيام 🌷</span></div>
+                <!-- هنا تم إضافة الصورتين الجديدتين تلقائياً -->
+ <div class="album-card"><img src="photo5.jpg"><span>اجمل عيون في الكون انا شوفتها 🌟</span></div>
+                 <div class="album-card"><img src="photo6.jpg"><span>صورتي جنب القمر 🌟</span></div>
+<div class="album-card"><img src="photo7.jpg"><span>احسن نظرة انا عشتها 🌟</span></div>
+                <div class="album-card"><img src="photo8.jpg"><span>تفاصيلك الجميلة 🌸</span></div>
+                <div class="album-card"><img src="photo9.jpg"><span> ❤️اول ضحكتك</span></div>
+                <div class="album-card"><img src="photo10.jpg"><span>❤️اول خروجة لينا سوا</span></div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // 1. // عداد الوقت (أيام، ساعات، دقائق، ثواني)
+const startDate = new Date("2026-04-11T00:00:00"); 
+
+function updateTimer() {
+    const now = new Date();
+    const diff = now - startDate;
+    
+    if (diff < 0) {
+        document.getElementById("timer").innerHTML = `
+            <div style="direction: rtl; text-align: center; color: #e91e63; font-family: sans-serif; font-size: 1.2rem; font-weight: bold; padding: 20px;">
+                في انتظار أجمل بداية... ❤️
+            </div>
+        `;
+        return;
+    }
+
+    // تم إضافة + 1 لضمان ظهور الرقم 90 يوم كما تحب
+    const days = Math.floor(diff / (1000 * 60 * 60 * 24)) + 1;
+    const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+    const minutes = Math.floor((diff / (1000 * 60)) % 60);
+    const seconds = Math.floor((diff / 1000) % 60);
+    
+    // تصميم "لزيز" متكامل يعتمد على الـ Flexbox لترتيب العناصر وحمايتها من اللخبطة
+    document.getElementById("timer").innerHTML = `
+        <div style="direction: rtl; text-align: center; font-family: system-ui, -apple-system, sans-serif; background: #fff0f3; padding: 20px; border-radius: 20px; display: inline-block; box-shadow: 0 8px 24px rgba(233,30,99,0.15); border: 1px solid #ffe3e8;">
+            
+            <div style="color: #e91e63; font-size: 1.3rem; font-weight: bold; margin-bottom: 15px;">
+                بقالنا مع بعض... ❤️
+            </div>
+            
+            <div style="display: flex; gap: 10px; justify-content: center; align-items: center;">
+                
+                <div style="background: white; padding: 10px 15px; border-radius: 12px; min-width: 65px; box-shadow: 0 4px 10px rgba(0,0,0,0.03); border: 1px solid #fff0f3;">
+                    <span style="display: block; font-size: 1.6rem; font-weight: bold; color: #333;">${days}</span>
+                    <span style="font-size: 0.8rem; color: #888; font-weight: 500;">يوم</span>
+                </div>
+                
+                <div style="background: white; padding: 10px 15px; border-radius: 12px; min-width: 65px; box-shadow: 0 4px 10px rgba(0,0,0,0.03); border: 1px solid #fff0f3;">
+                    <span style="display: block; font-size: 1.6rem; font-weight: bold; color: #333;">${hours}</span>
+                    <span style="font-size: 0.8rem; color: #888; font-weight: 500;">ساعة</span>
+                </div>
+                
+                <div style="background: white; padding: 10px 15px; border-radius: 12px; min-width: 65px; box-shadow: 0 4px 10px rgba(0,0,0,0.03); border: 1px solid #fff0f3;">
+                    <span style="display: block; font-size: 1.6rem; font-weight: bold; color: #333;">${minutes}</span>
+                    <span style="font-size: 0.8rem; color: #888; font-weight: 500;">دقيقة</span>
+                </div>
+                
+                <div style="background: white; padding: 10px 15px; border-radius: 12px; min-width: 65px; box-shadow: 0 4px 10px rgba(0,0,0,0.03); border: 1px solid #fff0f3;">
+                    <span style="display: block; font-size: 1.6rem; font-weight: bold; color: #e91e63;">${seconds}</span>
+                    <span style="font-size: 0.8rem; color: #888; font-weight: 500;">ثانية</span>
+                </div>
+                
+            </div>
+        </div>
+    `;
+}
+
+setInterval(updateTimer, 1000);
+updateTimer();
+
+        // 2. إظهار المحتوى وتساقط الورود + نافذة الشهرين
+        function showContent() {
+            document.getElementById("anniversaryModal").classList.add("active");
+            document.getElementById("message").style.display = "block";
+            document.getElementById("album").style.display = "block";
+            createFlowers();
+        }
+
+        function closeModal() {
+            document.getElementById("anniversaryModal").classList.remove("active");
+            setTimeout(() => {
+                document.getElementById("message").scrollIntoView({ behavior: "smooth" });
+            }, 300);
+        }
+
+        function createFlowers() {
+            const flowers = ['🌸', '🌹', '✨', '💖'];
+            for(let i=0; i<40; i++) {
+                setTimeout(() => {
+                    let flower = document.createElement('div');
+                    flower.className = 'flower';
+                    flower.innerHTML = flowers[Math.floor(Math.random() * flowers.length)];
+                    flower.style.left = Math.random() * 100 + 'vw';
+                    flower.style.animationDuration = (Math.random() * 3 + 2) + 's';
+                    flower.style.fontSize = Math.random() * 20 + 15 + 'px';
+                    document.body.appendChild(flower);
+                    setTimeout(() => flower.remove(), 5000);
+                }, i * 100);
+            }
+        }
+
+        console.log("%cأنتي أحلى كود كتبته في حياتي يا أروى ❤️", "color: #ff3d7a; font-size: 25px; font-weight: bold; text-shadow: 2px 2px rgba(0,0,0,0.1);");
+
+        function createFloatingHearts() {
+            const heart = document.createElement("div");
+            heart.className = "heart";
+            heart.innerHTML = "❤";
+            heart.style.left = Math.random()*100 + "vw";
+            heart.style.fontSize = (15 + Math.random()*25) + "px";
+            heart.style.animationDuration = (6 + Math.random()*7) + "s";
+            document.body.appendChild(heart);
+            setTimeout(() => heart.remove(), 12000);
+        }
+        setInterval(createFloatingHearts, 500);
+    </script>
+</body>
+</html>
+
+</body>
+</html>
